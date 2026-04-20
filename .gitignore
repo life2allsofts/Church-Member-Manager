@@ -1,0 +1,26 @@
+# Flutter/Dart
+.Dart_tool/
+.pub/
+build/
+*.lock
+*.pid
+*.log
+*.iml
+*.iws
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+/android/.gradle/
+/android/local.properties
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/flutter_assets/
+/ios/ServiceDefinitions.json
+/coverage/
+/test/.test_coverage.dart
+/pubspec.lock
